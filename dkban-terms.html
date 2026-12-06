@@ -1,67 +1,35 @@
 <!doctype html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#070203">
-<title>Termos de Serviço — DKBan</title>
-<style>
-:root{--bg:#070203;--card:#140507;--border:#3d0c11;--accent:#d92518;--button:#5C0807;--soft:#f0695a;--text:#f5edfa;--muted:#b3a0c2;--green:#4ade80}
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#070203"><title>Termos de Serviço — DKBan</title><style>
+:root{--bg:#070203;--card:#140507;--border:#3d0c11;--red:#d92518;--button:#5C0807;--text:#f5edfa;--muted:#b3a0c2}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at top,#220808 0%,var(--bg) 55%);color:var(--text);font:16px/1.7 Arial,Helvetica,sans-serif;padding:28px 16px}
-main{max-width:920px;margin:0 auto}
-header,.panel{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:26px;margin:0 0 20px;box-shadow:0 12px 34px #0009}
-h1,h2{line-height:1.25}h1{margin:0 0 8px;font-size:clamp(27px,5vw,38px)}h2{margin-top:28px;color:var(--soft);font-size:21px}
-p,li{color:var(--text)}.muted,small{color:var(--muted)}
-a{color:var(--soft)}.button{display:inline-block;background:var(--button);color:white;text-decoration:none;padding:12px 18px;border-radius:10px;font-weight:700;border:1px solid #8a1710;margin:6px 8px 0 0}
-.button:hover{background:var(--accent)}
-nav{margin-top:18px}ul{padding-left:22px}.notice{border-left:3px solid var(--accent);padding:10px 14px;background:#b3140c11;border-radius:7px}
-footer{text-align:center;color:var(--muted);padding:12px}
-</style>
-</head>
-<body>
-<main>
-<header>
-<p class="muted">DOCUMENTAÇÃO OFICIAL • DKBAN</p>
-<h1>Termos de Serviço</h1>
-<p class="muted">Regras para utilização do bot DKBan no Discord</p>
-<nav><a class="button" href="index.html">Início</a><a class="button" href="dkban-privacy.html">Política de Privacidade</a><a class="button" href="dkban-terms.html">Termos de Serviço</a></nav>
-</header>
+body{margin:0;min-height:100vh;padding:24px 16px;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at top,#2a0808 0%,var(--bg) 65%);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+main{width:100%;max-width:760px}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:clamp(24px,5vw,42px);text-align:center;box-shadow:0 14px 40px #0009}
+.eyebrow{color:var(--muted);font-size:12px;letter-spacing:2px;font-weight:bold}
+h1{font-size:clamp(30px,7vw,46px);margin:12px 0;color:var(--text)}
+p{color:var(--muted);line-height:1.7}
+.links{display:grid;gap:14px;margin-top:30px}
+a.button{display:block;padding:16px 18px;border-radius:11px;background:var(--button);border:1px solid #8a1710;color:#fff;text-decoration:none;font-weight:bold;transition:background .18s ease,transform .18s ease}
+a.button:hover{background:var(--red);transform:translateY(-1px)}
+footer{margin-top:24px;color:var(--muted);font-size:13px}
 
-<section class="panel">
-<p><strong>Última atualização:</strong> 06 de dezembro de 2026</p>
-<h2>1. Aceitação dos termos</h2>
-<p>Ao adicionar, configurar ou utilizar o DKBan em um servidor do Discord, você concorda com estes Termos de Serviço. Caso não concorde, não utilize o bot.</p>
-<h2>2. Descrição do serviço</h2>
-<p>O DKBan oferece funcionalidades para comunidades no Discord. Conforme a configuração e a versão instalada, os recursos podem incluir moderação, atendimento por tickets, parcerias, quizzes, pontuação, rankings, estatísticas, economia virtual, loja e benefícios VIP.</p>
-<h2>3. Uso permitido</h2>
-<ul>
-<li>Utilize o bot em conformidade com os Termos de Serviço e as Diretrizes da Comunidade do Discord.</li>
-<li>Não utilize comandos ou integrações para ameaçar, assediar, fraudar ou prejudicar outras pessoas.</li>
-<li>Não tente explorar falhas, contornar permissões ou comprometer a infraestrutura do bot.</li>
-<li>Não utilize o serviço para atividades ilegais ou para distribuir conteúdo proibido.</li>
-</ul>
-<h2>4. Responsabilidade dos administradores</h2>
-<p>Os administradores de cada servidor são responsáveis por configurar corretamente cargos, permissões, canais, mensagens e recursos do bot. A equipe do servidor também deve assegurar que seus procedimentos de moderação e atendimento respeitem as regras do Discord e a legislação aplicável.</p>
-<h2>5. Recursos virtuais</h2>
-<p>Pontos, moedas, níveis, rankings, itens, vantagens e saldos gerados por funcionalidades do bot são recursos virtuais vinculados ao funcionamento do serviço. Salvo informação expressa em contrário, não representam dinheiro real, não possuem valor monetário garantido e não podem ser convertidos em moeda.</p>
-<h2>6. Loja, pagamentos e benefícios</h2>
-<p>Se um servidor disponibilizar produtos, kits, assinaturas ou benefícios pagos, as condições específicas, valores, prazos, entrega, cancelamento e suporte deverão ser informados pelo responsável pela oferta. Não presuma que uma compra realizada em um servidor seja administrada diretamente pela equipe do DKBan.</p>
-<h2>7. Disponibilidade e alterações</h2>
-<p>O serviço pode passar por atualizações, manutenção, interrupções ou alterações de funcionalidades. Não é garantido funcionamento contínuo ou livre de erros.</p>
-<h2>8. Suspensão ou encerramento</h2>
-<p>O acesso ao bot ou a determinados recursos poderá ser limitado ou encerrado em caso de abuso, violação destes termos, exigência legal, risco à segurança ou necessidade operacional.</p>
-<h2>9. Limitação de responsabilidade</h2>
-<p>Na medida permitida pela legislação aplicável, o DKBan não garante que o serviço atenderá a todas as necessidades de cada servidor. A equipe não se responsabiliza por configurações incorretas feitas por administradores, decisões de moderação tomadas por terceiros ou indisponibilidades de plataformas externas.</p>
-<h2>10. Alterações dos termos</h2>
-<p>Estes termos poderão ser atualizados. A continuidade do uso após a publicação de alterações representa a aceitação da versão vigente, na medida permitida pela legislação aplicável.</p>
-<h2>11. Contato e suporte</h2>
-<p>Para dúvidas, problemas ou solicitações, utilize o canal oficial:</p>
-<p><a href="https://discord.com/channels/1333837114604916782/1451696103715242024" target="_blank" rel="noopener noreferrer">Abrir canal de atendimento e suporte</a></p>
-<p>Convite da comunidade: <a href="https://discord.gg/Sua2kCMV5F" target="_blank" rel="noopener noreferrer">discord.gg/Sua2kCMV5F</a></p>
-</section>
-
-<footer>DKBan • Documentação do serviço</footer>
-</main>
-</body>
-</html>
+body{display:block;padding:28px 16px}
+main{margin:0 auto}
+.panel{text-align:left;margin-bottom:18px;padding:clamp(22px,4vw,34px)}
+h1{font-size:clamp(27px,5vw,36px)}
+h2{color:#f0695a;margin-top:28px;font-size:21px}
+p,li{color:var(--text);line-height:1.75}
+nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+nav a{padding:10px 14px;border-radius:9px;background:var(--button);border:1px solid #8a1710;color:#fff;text-decoration:none;font-weight:bold}
+nav a:hover{background:var(--red)}
+</style></head>
+<body><main><section class="panel"><p class="eyebrow">DOCUMENTAÇÃO OFICIAL • DKBAN</p><h1>Termos de Serviço</h1><nav><a href="index.html">Início</a><a href="dkban-privacy.html">Privacidade</a><a href="dkban-terms.html">Termos de Serviço</a></nav><p><strong>Última atualização:</strong> 06 de dezembro de 2026</p>
+<h2>1. Aceitação</h2><p>Ao adicionar, configurar ou utilizar o DKBan em um servidor do Discord, você concorda com estes Termos de Serviço. Caso não concorde, não utilize o bot.</p>
+<h2>2. Descrição do serviço</h2><p>O DKBan oferece ferramentas para comunidades no Discord. Conforme a configuração e a versão instalada, os recursos podem incluir moderação, tickets, parcerias, quizzes, pontuação, rankings, estatísticas, economia virtual, loja e benefícios VIP.</p>
+<h2>3. Uso permitido</h2><ul><li>Utilize o bot em conformidade com as regras do Discord e a legislação aplicável.</li><li>Não utilize recursos para ameaçar, assediar, fraudar ou prejudicar outras pessoas.</li><li>Não tente explorar falhas, contornar permissões ou comprometer a infraestrutura.</li><li>Não utilize o serviço para atividades ilegais ou distribuição de conteúdo proibido.</li></ul>
+<h2>4. Responsabilidade dos administradores</h2><p>Os administradores são responsáveis por configurar cargos, permissões, canais e recursos corretamente, além de garantir que as práticas do servidor respeitem as regras aplicáveis.</p>
+<h2>5. Recursos virtuais</h2><p>Pontos, moedas, níveis, rankings, itens e vantagens são recursos virtuais vinculados ao serviço. Salvo informação expressa em contrário, não representam dinheiro real, não possuem valor monetário garantido e não podem ser convertidos em moeda.</p>
+<h2>6. Loja e benefícios</h2><p>Se um servidor oferecer produtos ou benefícios pagos, o responsável pela oferta deverá informar condições, valores, prazos, entrega, cancelamento e suporte. Não presuma que uma compra feita em um servidor seja administrada diretamente pela equipe do DKBan.</p>
+<h2>7. Disponibilidade e suspensão</h2><p>O serviço pode passar por atualizações, manutenção, interrupções ou alterações. O acesso poderá ser limitado em caso de abuso, violação destes termos, risco à segurança ou necessidade operacional.</p>
+<h2>8. Limitação de responsabilidade</h2><p>O DKBan não garante funcionamento contínuo ou livre de erros. Na medida permitida pela legislação, não se responsabiliza por configurações incorretas feitas por administradores, decisões tomadas por terceiros ou indisponibilidade de plataformas externas.</p>
+<h2>9. Alterações e suporte</h2><p>Estes termos poderão ser atualizados. Para dúvidas ou suporte, acesse o <a href="https://discord.com/channels/1333837114604916782/1451696103715242024">canal oficial de atendimento</a> ou o <a href="https://discord.gg/Sua2kCMV5F">servidor da comunidade</a>.</p></section><footer style="text-align:center;color:#b3a0c2">DKBan • Documentação oficial</footer></main></body></html>
