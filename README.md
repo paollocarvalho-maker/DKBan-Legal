@@ -1,7 +1,4 @@
-# DKBan
-
+# DKBan-legal
 Documentos oficiais de Termos de Serviço e Política de Privacidade do bot DKBan para Discord.
-
-- [Página inicial](index.html)
-- [Política de Privacidade](dkban-privacy.html)
-- [Termos de Serviço](dkban-terms.html)
+https://paollocarvalho-maker.github.io/DKBan-legal/privacy.html?utm_source=chatgpt.com
+https://paollocarvalho-maker.github.io/DKBan-legal/terms.html?utm_source=chatgpt.com
